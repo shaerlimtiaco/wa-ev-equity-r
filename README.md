@@ -25,6 +25,7 @@ Built in **R** with `sf`, `tidyverse`, `spdep` and `spatialreg`. This is a follo
 3. **Model 2: log regression** with poverty, renters and chargers. It explains 47% of the variation. I used `log1p()` because some tracts have 0 EVs or 0 chargers.
 4. **Spatial check.** A map of Model 2's errors showed clear clustering: it over-predicted EVs across rural Eastern and Central Washington and under-predicted around Puget Sound. **Moran's I = 0.45 (p < 0.001)** confirmed neighboring tracts have similar errors, so Model 2's results were overconfident.
 5. **Model 3: spatial error model** (`spatialreg::errorsarlm`, queen-contiguity neighbors). It accounts for the fact that neighboring tracts share unmeasured traits.
+6. **Check the fix.** Running Moran's I again on Model 3's errors gives **−0.09 (p = 1)**: the clustering is gone, so Model 3's results can be trusted where Model 2's could not.
 
 ## Results
 
