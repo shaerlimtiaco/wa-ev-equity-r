@@ -1,0 +1,30 @@
+
+Call:
+errorsarlm(formula = log1p(evs_per_1000) ~ Poverty + pct_renters + 
+    log1p(ports_per_10k), data = tracts_m, listw = lw, zero.policy = TRUE)
+
+Residuals:
+       Min         1Q     Median         3Q        Max 
+-3.4870263 -0.2309990  0.0053092  0.2292395  2.1152776 
+
+Type: error 
+Regions with no neighbours included:
+ 258 260 314 
+Coefficients: (asymptotic standard errors) 
+                        Estimate  Std. Error  z value  Pr(>|z|)
+(Intercept)           3.89471322  0.05583834  69.7498 < 2.2e-16
+Poverty              -0.01309511  0.00121313 -10.7945 < 2.2e-16
+pct_renters          -0.00898168  0.00068721 -13.0698 < 2.2e-16
+log1p(ports_per_10k)  0.06015472  0.00651677   9.2308 < 2.2e-16
+
+Lambda: 0.81672, LR test value: 1148.9, p-value: < 2.22e-16
+Asymptotic standard error: 0.014456
+    z-value: 56.498, p-value: < 2.22e-16
+Wald statistic: 3192.1, p-value: < 2.22e-16
+
+Log likelihood: -1045.656 for error model
+ML residual variance (sigma squared): 0.15863, (sigma: 0.39829)
+Number of observations: 1769 
+Number of parameters estimated: 6 
+AIC: 2103.3, (AIC for lm: 3250.2)
+
